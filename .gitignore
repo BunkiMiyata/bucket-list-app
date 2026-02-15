@@ -2,3 +2,7 @@
 __pycache__/
 *.db
 *.log
+
+__pycache__/
+*.pyc
+
